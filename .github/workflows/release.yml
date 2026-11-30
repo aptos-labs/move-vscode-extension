@@ -13,6 +13,9 @@ env:
   FETCH_DEPTH: 0 # pull in the tags for the version string
   MACOSX_DEPLOYMENT_TARGET: 13.0
 
+permissions:
+  contents: read
+
 jobs:
   dist:
     if: ${{ github.repository == 'aptos-labs/move-vscode-extension' || github.event_name == 'workflow_dispatch' }}
