@@ -65,3 +65,5 @@ paths = { git = "https://github.com/rust-lang/rust-analyzer.git", rev = "2026-09
 vfs = { git = "https://github.com/rust-lang/rust-analyzer.git", rev = "2026-09-07" }
 vfs-notify = { git = "https://github.com/rust-lang/rust-analyzer.git", rev = "2026-09-07" }
 
+syntax = { path = "crates/syntax" }
+
